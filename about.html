@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABOUT // CODE &amp; SYSTEMS</title>
+  <meta name="description" content="I am an operator who writes code. I build systems for real businesses, including my own.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>CODE // SYSTEMS</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">./index</a>
+        <a href="./projects.html" class="nav-link">./projects</a>
+        <a href="./about.html" class="nav-link is-active">./about</a>
+        <a href="./contact.html" class="nav-link">./contact</a>
+      </nav>
+
+      <a href="./contact.html" class="nav-action magnetic">INIT_PROJECT</a>
+
+      <button type="button" class="burger" data-burger aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" data-drawer aria-label="Mobile navigation">
+    <a href="./index.html">./index — Console</a>
+    <a href="./projects.html">./projects — Deployed Systems</a>
+    <a href="./about.html" class="is-active">./about — Operator Philosophy</a>
+    <a href="./contact.html">./contact — Direct Link</a>
+  </nav>
+
+  <div class="page-shell">
+    <main class="section">
+      <div class="container">
+         <div class="console-bar">
+            <span>ACTIVE_NODE // SUBSYSTEM_VIEW</span>
+            <div class="console-bar-links">
+              <a href="./index.html" class="btn btn-ghost">&lt;- CONSOLE (./index.html)</a>
+              <a href="./projects.html" class="btn btn-ghost">PROJECTS</a>
+              <a href="./contact.html" class="btn">CONTACT</a>
+            </div>
+          </div>
+        <div class="section-head">
+          <h1 class="section-title">OPERATOR_SPEC // PHILOSOPHY &amp; STACK</h1>
+          <span class="section-meta">FIELD_TESTED_DAILY</span>
+        </div>
+
+        <div class="grid-2">
+          <div class="spec-panel">
+            <h3>01 // PHILOSOPHY</h3>
+            <ul class="spec-list">
+              <li>I am an operator who writes code. I build systems for real businesses, including my own.</li>
+              <li>Ship a reliable core workflow first, then layer clean interfaces on top of proven operations.</li>
+              <li>Every feature is stress-tested on live shifts and real revenue: <strong>$10,000+ in one season</strong> and <strong>Saves 1 hour of manual work daily</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="spec-panel">
+            <h3>02 // STACK &amp; RUNTIME</h3>
+            <ul class="spec-list">
+              <li>Python backend services and Telegram bots (`aiogram`) backed by `PostgreSQL`, `asyncpg`, and `SQLite`.</li>
+              <li>Production deployment on Linux servers via `systemd`, lightweight web storefronts, and practical LLM/OCR pipelines.</li>
+            </ul>
+            <div class="stack-chips">
+              <span class="chip">Python</span>
+              <span class="chip">aiogram</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">Linux / systemd</span>
+              <span class="chip">LLM / OCR APIs</span>
+              <span class="chip">HTML / CSS / JS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-strip">
+          <div>
+            <h2>READY TO AUTOMATE A REAL WORKFLOW?</h2>
+            <p>Inspect the deployed case studies or send over the bottleneck you want eliminated.</p>
+          </div>
+          <div class="hero-cta" style="margin-top: 0;">
+            <a href="./projects.html" class="btn btn-ghost magnetic">ALL_PROJECTS</a>
+            <a href="./contact.html" class="btn magnetic">CONTACT -&gt;</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>CODE // SYSTEMS — STANISLAV</span>
+        <span><a href="https://t.me/protman34_bot" target="_blank" rel="noopener noreferrer">GreenPulse Bot</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT // CODE &amp; SYSTEMS</title>
+  <meta name="description" content="Direct channels to discuss Telegram bots, automation, storefronts, or custom operational systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>CODE // SYSTEMS</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link">./index</a>
+        <a href="./projects.html" class="nav-link">./projects</a>
+        <a href="./about.html" class="nav-link">./about</a>
+        <a href="./contact.html" class="nav-link is-active">./contact</a>
+      </nav>
+
+      <a href="./projects.html" class="nav-action magnetic">VIEW_CASES</a>
+
+      <button type="button" class="burger" data-burger aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" data-drawer aria-label="Mobile navigation">
+    <a href="./index.html">./index — Console</a>
+    <a href="./projects.html">./projects — Deployed Systems</a>
+    <a href="./about.html">./about — Operator Philosophy</a>
+    <a href="./contact.html" class="is-active">./contact — Direct Link</a>
+  </nav>
+
+  <div class="page-shell">
+    <main class="section">
+      <div class="container">
+         <div class="console-bar">
+            <span>ACTIVE_NODE // SUBSYSTEM_VIEW</span>
+            <div class="console-bar-links">
+              <a href="./index.html" class="btn btn-ghost">&lt;- CONSOLE (./index.html)</a>
+              <a href="./projects.html" class="btn btn-ghost">PROJECTS</a>
+              <a href="./contact.html" class="btn">CONTACT</a>
+            </div>
+          </div>
+        <div class="section-head">
+          <h1 class="section-title">DIRECT_LINK // OPEN_CHANNEL</h1>
+          <span class="section-meta">RESPONSE_MODE: DIRECT</span>
+        </div>
+
+        <div class="contact-layout">
+          <div>
+            <div class="spec-panel" style="margin-bottom: 16px;">
+              <h3>HOW_WE_START</h3>
+              <ul class="spec-list">
+                <li>Describe the manual bottleneck, order flow, or tracking gap slowing your operation down.</li>
+                <li>We align on architecture, realistic timeline, and a working prototype without buzzword fluff.</li>
+                <li>Fastest response channel is Telegram.</li>
+              </ul>
+            </div>
+
+            <div class="channel-list">
+              <a href="https://t.me/Shdow_Key" target="_blank" rel="noopener noreferrer" class="channel-item">
+                <div>
+                  <span class="channel-label">CHANNEL_01 // TELEGRAM_DIRECT</span>
+                  <span>@Shdow_Key</span>
+                </div>
+                <span class="sys-arrow">-&gt;</span>
+              </a>
+
+              <a href="mailto:frytrydo45@duck.com" class="channel-item">
+                <div>
+                  <span class="channel-label">CHANNEL_02 // EMAIL</span>
+                  <span>frytrydo45@duck.com</span>
+                </div>
+                <span class="sys-arrow">-&gt;</span>
+              </a>
+
+              <a href="https://github.com/StaDos" target="_blank" rel="noopener noreferrer" class="channel-item">
+                <div>
+                  <span class="channel-label">CHANNEL_03 // SOURCE_REPOS</span>
+                  <span>github.com/StaDos</span>
+                </div>
+                <span class="sys-arrow">-&gt;</span>
+              </a>
+
+              <a href="https://t.me/protman34_bot" target="_blank" rel="noopener noreferrer" class="channel-item">
+                <div>
+                  <span class="channel-label">LIVE_SYSTEM // GREENPULSE_BOT</span>
+                  <span>t.me/protman34_bot</span>
+                </div>
+                <span class="sys-arrow">-&gt;</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="sys-form" id="contactForm">
+            <div class="sys-card-top" style="margin-bottom: 4px;">
+              <span>PAYLOAD // TASK_BRIEF</span>
+              <span class="sys-badge">MAILTO_DISPATCH</span>
+            </div>
+
+            <div class="field-group">
+              <label for="name">SENDER_NAME</label>
+              <input class="sys-input" type="text" id="name" placeholder="Your name" required>
+            </div>
+
+            <div class="field-group">
+              <label for="email">RETURN_EMAIL</label>
+              <input class="sys-input" type="email" id="email" placeholder="you@domain.com" required>
+            </div>
+
+            <div class="field-group">
+              <label for="message">SYSTEM_REQUIREMENTS</label>
+              <textarea class="sys-textarea" id="message" placeholder="Describe the workflow, bot, or storefront you want to build..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn magnetic">TRANSMIT_MESSAGE -&gt;</button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>CODE // SYSTEMS — DIRECT_LINK</span>
+        <span><a href="./index.html">&lt;- RETURN_TO_CONSOLE</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./main.js"></script>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent(`[CODE // SYSTEMS] Task from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nTask:\n${message}`);
+      window.location.href = `mailto:frytrydo45@duck.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
