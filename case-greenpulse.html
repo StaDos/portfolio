@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CASE // GREENPULSE — CODE &amp; SYSTEMS</title>
-  <meta name="description" content="GreenPulse: custom plant-care scenarios with reminders, financial accounting with PDF exports, and an AI advisor grounded in live operational data.">
+  <title>GreenPulse: The Bot That Runs My Greenhouse — CODE // SYSTEMS</title>
+  <meta name="description" content="Case study: GreenPulse tracks plant-care cycles, logs cash flow into PDF ledgers, and powers an AI advisor with live operational data.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
@@ -19,13 +19,13 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Primary navigation">
-        <a href="./index.html" class="nav-link">./index</a>
+        <a href="./index.html" class="nav-link">./overview</a>
         <a href="./projects.html" class="nav-link is-active">./projects</a>
         <a href="./about.html" class="nav-link">./about</a>
         <a href="./contact.html" class="nav-link">./contact</a>
       </nav>
 
-      <a href="./contact.html" class="nav-action magnetic">INIT_PROJECT</a>
+      <a href="./contact.html" class="nav-action magnetic">Discuss your task</a>
 
       <button type="button" class="burger" data-burger aria-label="Toggle menu" aria-expanded="false">
         <span></span>
@@ -36,10 +36,10 @@
   </header>
 
   <nav class="mobile-drawer" data-drawer aria-label="Mobile navigation">
-    <a href="./index.html">./index — Console</a>
-    <a href="./projects.html" class="is-active">./projects — Deployed Systems</a>
-    <a href="./about.html">./about — Operator Philosophy</a>
-    <a href="./contact.html">./contact — Direct Link</a>
+    <a href="./index.html">./overview — Main</a>
+    <a href="./projects.html" class="is-active">./projects — Case Studies</a>
+    <a href="./about.html">./about — How I Ship</a>
+    <a href="./contact.html">./contact — Let's Talk</a>
   </nav>
 
   <div class="page-shell">
@@ -47,26 +47,21 @@
       <section class="case-header">
         <div class="container">
           <div class="console-bar">
-            <span>ACTIVE_NODE // SUBSYSTEM_VIEW</span>
+            <span>CASE_01 // GREENPULSE (BOT + WEB)</span>
             <div class="console-bar-links">
-              <a href="./index.html" class="btn btn-ghost">&lt;- CONSOLE (./index.html)</a>
-              <a href="./projects.html" class="btn btn-ghost">PROJECTS</a>
-              <a href="./contact.html" class="btn">CONTACT</a>
+              <a href="./projects.html" class="nav-link">&lt;- All projects</a>
+              <a href="./index.html" class="nav-link">Overview</a>
             </div>
           </div>
-          <div class="breadcrumb">
-            <a href="./projects.html">&lt;- ./projects</a>
-            <span>/</span>
-            <span>case-greenpulse</span>
-          </div>
-          <h1 class="case-title">MOD_01 // GREENPULSE_OS</h1>
+
+          <h1 class="case-title">GreenPulse: The Bot That Runs My Greenhouse</h1>
           <p class="case-summary">
-            A plant-care and greenhouse operations system built for daily execution:
-            a production Telegram bot paired with a web dashboard for care cycles and financial tracking.
+            I built GreenPulse because sticky notes and scattered chats don't scale past a small batch. It runs daily care schedules, tracks every dollar in and out, exports clean PDFs, and gives an AI advisor direct access to live plant and financial records.
           </p>
+
           <div class="case-links">
-            <a href="https://t.me/protman34_bot" target="_blank" rel="noopener noreferrer" class="btn magnetic">LAUNCH_BOT (@protman34_bot) -&gt;</a>
-            <a href="./contact.html" class="btn btn-ghost magnetic">REQUEST_SIMILAR_SYSTEM</a>
+            <a href="https://t.me/protman34_bot" target="_blank" rel="noopener noreferrer" class="btn magnetic">Test live bot (@protman34_bot) -&gt;</a>
+            <a href="https://77.216.135.nip.io" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">Open web app</a>
           </div>
         </div>
       </section>
@@ -74,58 +69,49 @@
       <section class="section">
         <div class="container">
           <div class="case-flow">
-            <article class="flow-card">
-              <span class="flow-step">01 // PROBLEM</span>
-              <h2>Fragmented care logs &amp; blind margins</h2>
-              <p>Running multiple plant batches in parallel while tracking feeding schedules, expenses, and sales in scattered notes causes missed tasks and distorted unit economics.</p>
-            </article>
+            <div class="flow-card">
+              <span class="flow-step">01 // BOTTLENECK</span>
+              <h2>Scattered notes &amp; blind margins</h2>
+              <p>When multiple plant batches run on different feeding and watering cycles, paper logs fail. Worse, expenses live in one chat while revenue sits in another—so you only see true profit when the season ends.</p>
+            </div>
 
-            <article class="flow-card">
-              <span class="flow-step">02 // SOLUTION</span>
-              <h2>Unified loop: care scenarios + ledger + AI</h2>
-              <p>Custom care scenarios with automated reminders, income/expense tracking with instant PDF exports, and an AI advisor with direct read access to active scenarios, plants, and financial figures.</p>
-            </article>
+            <div class="flow-card">
+              <span class="flow-step">02 // WHAT I BUILT</span>
+              <h2>Telegram bot + web dashboard on Postgres</h2>
+              <p>Built on Python, aiogram, asyncpg, APScheduler, and PostgreSQL. Operators assign custom care scenarios per batch, log cash flow in seconds, export PDF statements, and ask an AI advisor questions backed by real database rows.</p>
+            </div>
 
-            <article class="flow-card is-highlight">
-              <span class="flow-step">03 // RESULT</span>
-              <h2>Daily operational clarity</h2>
-              <p><strong>Used personally every single day</strong> in live greenhouse operations—from morning care checklists to clean PDF financial summaries.</p>
-            </article>
+            <div class="flow-card is-highlight">
+              <span class="flow-step">03 // OUTCOME</span>
+              <h2>Zero missed care cycles &amp; live unit economics</h2>
+              <p><strong>Scheduled alerts fire on time</strong> across active batches, <strong>PDF ledgers generate in one click</strong>, and the AI advisor answers based on actual inventory and spend—not generic web guesses.</p>
+            </div>
           </div>
 
           <div class="screens-block">
-            <div class="section-head" style="margin-bottom: 0;">
-              <h2 class="section-title">04 // SYSTEM_SCREENSHOTS</h2>
-              <span class="section-meta">CLICK_TO_OPEN_FULL</span>
+            <div class="section-head" style="margin-bottom: 12px;">
+              <h2 class="section-title">SYSTEM_SCREENS</h2>
+              <span class="section-meta">LIVE_PRODUCTION_UI</span>
             </div>
             <div class="screens-grid">
               <a href="./images/greenpulse01.png" target="_blank" rel="noopener noreferrer" class="screen-frame">
-                <img src="./images/greenpulse01.png" alt="GreenPulse interface screenshot 1">
-                <span class="screen-caption">FIG_01 // CARE_SCENARIOS &amp; REMINDERS</span>
+                <img src="./images/greenpulse01.png" alt="GreenPulse care schedule and bot workflow">
+                <span class="screen-caption">01 // Batch care scenarios &amp; reminders</span>
               </a>
               <a href="./images/greenpulse02.png" target="_blank" rel="noopener noreferrer" class="screen-frame">
-                <img src="./images/greenpulse02.png" alt="GreenPulse interface screenshot 2">
-                <span class="screen-caption">FIG_02 // FINANCE_PDF &amp; AI_ADVISOR</span>
+                <img src="./images/greenpulse02.png" alt="GreenPulse financial ledger and PDF export">
+                <span class="screen-caption">02 // Cash flow tracking &amp; PDF ledger</span>
               </a>
-            </div>
-          </div>
-
-          <div class="spec-panel" style="margin-bottom: 24px;">
-            <h3>05 // TECH_STACK</h3>
-            <div class="stack-chips">
-              <span class="chip">Python</span>
-              <span class="chip">aiogram</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">asyncpg</span>
-              <span class="chip">Linux / systemd</span>
-              <span class="chip">PDF Generation</span>
-              <span class="chip">LLM Context Integration</span>
+              <a href="./images/greenpulse03.png" target="_blank" rel="noopener noreferrer" class="screen-frame">
+                <img src="./images/greenpulse03.png" alt="GreenPulse AI advisor with live data context">
+                <span class="screen-caption">03 // AI advisor grounded in live records</span>
+              </a>
             </div>
           </div>
 
           <div class="case-nav-bottom">
-            <a href="./projects.html" class="btn btn-ghost">&lt;- ALL_PROJECTS</a>
-            <a href="./case-shop.html" class="btn magnetic">NEXT_CASE: E-COMMERCE -&gt;</a>
+            <a href="./projects.html" class="btn btn-ghost">&lt;- Back to projects</a>
+            <a href="./case-shop.html" class="btn magnetic">Next case: Storefronts -&gt;</a>
           </div>
         </div>
       </section>
@@ -133,8 +119,8 @@
 
     <footer class="footer">
       <div class="container footer-inner">
-        <span>CODE // SYSTEMS — CASE_01: GREENPULSE</span>
-        <span><a href="https://t.me/protman34_bot" target="_blank" rel="noopener noreferrer">t.me/protman34_bot</a></span>
+        <span>CODE // SYSTEMS — BUILT BY AN OPERATOR WHO CODES</span>
+        <span>GITHUB: <a href="https://github.com/StaDos" target="_blank" rel="noopener noreferrer">github.com/StaDos</a></span>
       </div>
     </footer>
   </div>
