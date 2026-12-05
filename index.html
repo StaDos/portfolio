@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY_SKILLS — Stanislav | Development &amp; Automation</title>
+    <meta name="description" content="Stanislav — building bots, web storefronts, and workflow automation for business and daily operations.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0c0f0e;
+            --surface: #141917;
+            --surface-2: #1c2420;
+            --ink: #f3f6f4;
+            --muted: #a3b0a9;
+            --green: #34d399;
+            --amber: #fbbf24;
+            --amber-ink: #140e02;
+            --coral: #fb7185;
+            --border: rgba(243, 246, 244, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 84px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        header.nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(12, 15, 14, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 68px;
+            gap: 12px;
+        }
+
+        .brand {
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.04em;
+            color: var(--ink);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            flex-shrink: 0;
+        }
+
+        .brand-dot {
+            width: 9px;
+            height: 9px;
+            background: var(--green);
+            display: inline-block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid transparent;
+        }
+
+        .nav-links a:hover {
+            color: var(--ink);
+            background: var(--surface);
+            border-color: var(--border);
+        }
+
+        .nav-links svg {
+            width: 18px;
+            height: 18px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            flex-shrink: 0;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 22px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-decoration: none;
+            border: 1px solid transparent;
+            cursor: pointer;
+        }
+
+        .btn-green {
+            background: var(--green);
+            color: #052e16;
+        }
+
+        .btn-green:hover {
+            background: #6ee7b7;
+        }
+
+        .btn-amber {
+            background: var(--amber);
+            color: var(--amber-ink);
+        }
+
+        .btn-amber:hover {
+            background: #fcd34d;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--ink);
+            border-color: var(--border);
+        }
+
+        .btn-ghost:hover {
+            border-color: var(--ink);
+        }
+
+        /* 01. Intro (Hero) */
+        .hero {
+            padding: 48px 0 32px;
+        }
+
+        .hero-box {
+            background: linear-gradient(135deg, #13221c 0%, #161b18 60%, #211b11 100%);
+            border: 1px solid rgba(52, 211, 153, 0.25);
+            border-radius: 16px;
+            padding: 44px;
+        }
+
+        .who-tag {
+            display: inline-block;
+            background: var(--amber);
+            color: var(--amber-ink);
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 8px 16px;
+            border-radius: 0;
+            margin-bottom: 22px;
+            letter-spacing: -0.01em;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 4.4vw, 3.3rem);
+            line-height: 1.13;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            max-width: 820px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 .hl-green {
+            color: var(--green);
+        }
+
+        .hero h1 .hl-amber {
+            color: var(--amber);
+        }
+
+        .hero p {
+            font-size: 1.08rem;
+            color: #d6dfd9;
+            max-width: 680px;
+            margin-bottom: 28px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* Sections */
+        section {
+            padding: 44px 0;
+        }
+
+        .sec-head {
+            margin-bottom: 28px;
+        }
+
+        .sec-head h2 {
+            font-size: clamp(1.55rem, 3vw, 2.15rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 6px;
+        }
+
+        .sec-head p {
+            color: var(--muted);
+            max-width: 640px;
+        }
+
+        /* 02. What I Build & Tools */
+        .about-band {
+            background: var(--amber);
+            color: var(--amber-ink);
+            border-radius: 0;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .about-band h2 {
+            font-size: clamp(1.55rem, 3vw, 2.05rem);
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: var(--amber-ink);
+        }
+
+        .about-band p {
+            color: #261b04;
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        .about-band p:last-child {
+            margin-bottom: 0;
+        }
+
+        .about-panel {
+            background: #140e02;
+            color: var(--ink);
+            padding: 24px;
+            border-radius: 0;
+        }
+
+        .about-panel h3 {
+            color: var(--amber);
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 14px;
+        }
+
+        .about-panel ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 0.94rem;
+            color: #e6ebe8;
+        }
+
+        .about-panel li::before {
+            content: "▪ ";
+            color: var(--green);
+            font-weight: 700;
+        }
+
+        /* 03. Projects (Desktop Grid) */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .proj-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .proj-banner {
+            padding: 13px 20px;
+            font-weight: 800;
+            font-size: 0.82rem;
+            letter-spacing: 0.03em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .banner-green {
+            background: var(--green);
+            color: #052e16;
+        }
+
+        .banner-amber {
+            background: var(--amber);
+            color: var(--amber-ink);
+        }
+
+        .banner-coral {
+            background: var(--coral);
+            color: #26070d;
+        }
+
+        .proj-shot {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid var(--border);
+            background: var(--surface-2);
+        }
+
+        .proj-body {
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: space-between;
+            gap: 18px;
+        }
+
+        .proj-body h3 {
+            font-size: 1.22rem;
+            margin-bottom: 8px;
+        }
+
+        .proj-body p {
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .proj-short {
+            display: none;
+        }
+
+        .proj-link {
+            color: var(--green);
+            font-weight: 700;
+            font-size: 0.92rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .proj-link:hover {
+            text-decoration: underline;
+        }
+
+        .projects-github-bar {
+            margin-top: 18px;
+            padding: 14px 18px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .projects-github-bar span {
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .github-inline-link {
+            color: var(--amber);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+
+        .github-inline-link:hover {
+            text-decoration: underline;
+        }
+
+        /* 04. How I Work */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .step-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px;
+        }
+
+        .step-num {
+            display: inline-block;
+            background: var(--surface-2);
+            color: var(--green);
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 4px 10px;
+            margin-bottom: 12px;
+            flex-shrink: 0;
+        }
+
+        .step-card h3 {
+            font-size: 1.08rem;
+            margin-bottom: 6px;
+        }
+
+        .step-card p {
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        /* 05. Contact */
+        .contact-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .contact-box h2 {
+            font-size: 1.85rem;
+            margin-bottom: 10px;
+        }
+
+        .contact-box p {
+            color: var(--muted);
+            margin-bottom: 22px;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .form-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .form-stack input,
+        .form-stack textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--ink);
+            font-size: 0.95rem;
+        }
+
+        .form-stack input:focus,
+        .form-stack textarea:focus {
+            outline: none;
+            border-color: var(--green);
+        }
+
+        .form-stack textarea {
+            min-height: 104px;
+            resize: vertical;
+        }
+
+        /* Modal with Full Photo */
+        .modal-bg {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.84);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 200;
+        }
+
+        .modal-bg.open {
+            display: flex;
+        }
+
+        .modal-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            max-width: 580px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 24px;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            width: 34px;
+            height: 34px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background: var(--surface-2);
+            color: var(--ink);
+            font-size: 1.15rem;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .modal-shot {
+            width: 100%;
+            max-height: 260px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            margin-bottom: 16px;
+            display: block;
+            background: var(--surface-2);
+        }
+
+        .modal-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            padding-right: 36px;
+        }
+
+        .modal-card p {
+            color: var(--muted);
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .modal-card strong {
+            color: var(--ink);
+        }
+
+        .modal-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 28px 0;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        @media (max-width: 900px) {
+            .projects-grid { grid-template-columns: 1fr; }
+            .about-band { grid-template-columns: 1fr; padding: 28px; }
+            .steps-grid { grid-template-columns: 1fr 1fr; }
+            .contact-box { grid-template-columns: 1fr; padding: 26px; }
+            .hero-box { padding: 28px; }
+        }
+
+        /* Mobile Adaptation */
+        @media (max-width: 680px) {
+            .container {
+                padding: 0 14px;
+            }
+            section {
+                padding: 24px 0;
+            }
+            .sec-head {
+                margin-bottom: 16px;
+            }
+            .sec-head h2 {
+                font-size: 1.35rem;
+            }
+            .sec-head p {
+                font-size: 0.9rem;
+            }
+            .nav-links {
+                gap: 4px;
+            }
+            .nav-links a {
+                padding: 8px 9px;
+                background: var(--surface);
+                border-color: var(--border);
+            }
+            .nav-links .nav-label {
+                display: none;
+            }
+            .nav-links svg {
+                width: 18px;
+                height: 18px;
+            }
+
+            .hero {
+                padding: 20px 0 12px;
+            }
+            .hero-box {
+                padding: 20px 16px;
+                border-radius: 12px;
+            }
+            .who-tag {
+                font-size: 0.78rem;
+                padding: 6px 11px;
+                margin-bottom: 14px;
+            }
+            .hero h1 {
+                font-size: 1.52rem;
+                line-height: 1.24;
+                letter-spacing: -0.02em;
+                margin-bottom: 12px;
+            }
+            .hero p {
+                font-size: 0.94rem;
+                line-height: 1.55;
+                margin-bottom: 16px;
+            }
+
+            /* Lightweight buttons in one row on mobile */
+            .hero-actions {
+                flex-wrap: nowrap;
+                gap: 8px;
+            }
+            .hero-actions .btn {
+                flex: 1 1 0;
+                padding: 8px 10px;
+                font-size: 0.8rem;
+                font-weight: 600;
+                border-radius: 6px;
+                white-space: nowrap;
+            }
+            .hero-actions .btn-green {
+                background: rgba(52, 211, 153, 0.16);
+                color: var(--green);
+                border-color: rgba(52, 211, 153, 0.35);
+            }
+            .hero-actions .btn-ghost {
+                background: rgba(255, 255, 255, 0.03);
+                color: #d6dfd9;
+                border-color: rgba(243, 246, 244, 0.16);
+            }
+
+            .about-band {
+                padding: 20px 18px;
+                gap: 18px;
+            }
+            .about-band h2 {
+                font-size: 1.35rem;
+            }
+            .about-band p {
+                font-size: 0.92rem;
+            }
+            .about-panel {
+                padding: 16px;
+            }
+
+            /* Compact project list with thumbnail on mobile */
+            .projects-grid {
+                gap: 10px;
+            }
+            .proj-card {
+                flex-direction: row;
+                align-items: center;
+                padding: 11px 12px;
+                gap: 11px;
+                border-radius: 10px;
+                cursor: pointer;
+            }
+            .proj-card.accent-green { border-left: 4px solid var(--green); }
+            .proj-card.accent-amber { border-left: 4px solid var(--amber); }
+            .proj-card.accent-coral { border-left: 4px solid var(--coral); }
+
+            .proj-banner {
+                display: none;
+            }
+            .proj-shot {
+                width: 54px;
+                height: 54px;
+                border-radius: 8px;
+                border: 1px solid var(--border);
+                flex-shrink: 0;
+            }
+            .proj-body {
+                padding: 0;
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+                min-width: 0;
+            }
+            .proj-body > div {
+                min-width: 0;
+            }
+            .proj-body h3 {
+                font-size: 0.96rem;
+                margin-bottom: 2px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .proj-full {
+                display: none;
+            }
+            .proj-short {
+                display: block;
+                font-size: 0.8rem;
+                line-height: 1.32;
+                color: var(--muted);
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+            .proj-link {
+                flex-shrink: 0;
+                padding: 6px 9px;
+                background: var(--surface-2);
+                border: 1px solid var(--border);
+                border-radius: 7px;
+                font-size: 0.76rem;
+                white-space: nowrap;
+            }
+            .proj-link .link-text {
+                display: none;
+            }
+            .proj-link::before {
+                content: "Details";
+            }
+
+            .projects-github-bar {
+                margin-top: 12px;
+                padding: 11px 12px;
+                font-size: 0.84rem;
+                border-radius: 10px;
+            }
+            .projects-github-bar span {
+                font-size: 0.82rem;
+            }
+
+            /* Compact "How I Work" steps on mobile */
+            .steps-grid {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+            .step-card {
+                display: flex;
+                align-items: flex-start;
+                gap: 12px;
+                padding: 12px 14px;
+                border-radius: 10px;
+            }
+            .step-num {
+                margin-bottom: 0;
+                padding: 4px 8px;
+                font-size: 0.78rem;
+                line-height: 1.2;
+                margin-top: 2px;
+            }
+            .step-card h3 {
+                font-size: 0.96rem;
+                margin-bottom: 2px;
+            }
+            .step-card p {
+                font-size: 0.84rem;
+                line-height: 1.42;
+            }
+
+            .contact-box {
+                padding: 20px 16px;
+                gap: 18px;
+                border-radius: 12px;
+            }
+            .contact-box h2 {
+                font-size: 1.38rem;
+            }
+            .contact-box p {
+                font-size: 0.92rem;
+                margin-bottom: 14px;
+            }
+
+            /* Lightweight contact buttons in one row on mobile */
+            .contact-links {
+                flex-wrap: nowrap;
+                gap: 8px;
+            }
+            .contact-links .btn {
+                flex: 1 1 0;
+                padding: 8px 10px;
+                font-size: 0.8rem;
+                font-weight: 600;
+                border-radius: 6px;
+                white-space: nowrap;
+            }
+            .contact-links .btn-green {
+                background: rgba(52, 211, 153, 0.16);
+                color: var(--green);
+                border-color: rgba(52, 211, 153, 0.35);
+            }
+            .contact-links .btn-ghost {
+                background: rgba(255, 255, 255, 0.03);
+                color: #d6dfd9;
+                border-color: rgba(243, 246, 244, 0.16);
+            }
+            .form-stack .btn-amber {
+                padding: 10px 14px;
+                font-size: 0.88rem;
+                border-radius: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="#top" class="brand">
+                <span class="brand-dot"></span>
+                <span>MY_SKILLS</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#top" title="Home" aria-label="Home">
+                    <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>
+                    <span class="nav-label">Home</span>
+                </a>
+                <a href="#about" title="About & Stack" aria-label="About & Stack">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.8-4 5-6 8-6s6.2 2 8 6"/></svg>
+                    <span class="nav-label">About</span>
+                </a>
+                <a href="#projects" title="Projects" aria-label="Projects">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                    <span class="nav-label">Projects</span>
+                </a>
+                <a href="#contact" title="Contact" aria-label="Contact">
+                    <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    <span class="nav-label">Contact</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- 01. Intro -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-box">
+                    <span class="who-tag">Stanislav · Development &amp; Automation</span>
+                    <h1>I build <span class="hl-green">storefronts, bots</span> and automation that cut <span class="hl-amber">busywork</span>.</h1>
+                    <p>Practical tools shaped by hands-on operations: from plant care tracking and reminders to web stores and bots that save hours on spreadsheets, orders, and documents.</p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-green">My projects</a>
+                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. Who I Am, What I Build & Tools -->
+        <section id="about">
+            <div class="container">
+                <div class="about-band">
+                    <div>
+                        <h2>Hi, I'm Stanislav</h2>
+                        <p>I combine hands-on fieldwork with software development. When you deal with routine tasks, waybills, orders, and tracking every day, you quickly see where code genuinely helps and where it only gets in the way.</p>
+                        <p>I build straightforward tools that run reliably day to day without needing a hundred-page manual.</p>
+                    </div>
+                    <div class="about-panel">
+                        <h3>What I Build &amp; Tools</h3>
+                        <ul>
+                            <li>Telegram bots (Python, aiogram, broadcasts, order intake, tracking)</li>
+                            <li>Web storefronts &amp; catalogs (HTML, CSS, Vanilla JS)</li>
+                            <li>Databases &amp; PDF reports / waybills (SQLite, PostgreSQL)</li>
+                            <li>AI assistants &amp; practical integrations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. Projects -->
+        <section id="projects">
+            <div class="container">
+                <div class="sec-head">
+                    <h2>Projects &amp; Solutions</h2>
+                    <p>Real tools running in practice — no fluff or empty hype.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="proj-card accent-green" data-card="greenpulse">
+                        <div class="proj-banner banner-green">
+                            <span>GREENPULSE</span>
+                            <span>Bot + Web</span>
+                        </div>
+                        <img src="images/greenpulse01.png" alt="GreenPulse — care and finance tracking" class="proj-shot">
+                        <div class="proj-body">
+                            <div>
+                                <h3>GreenPulse</h3>
+                                <p class="proj-full">Plant care reminders, task tracking, and financial accounting with PDF exports. Works for home plant collections as well as commercial greenhouses.</p>
+                                <p class="proj-short">Care reminders, daily tasks, and PDF financial audit.</p>
+                            </div>
+                            <a href="#projects" class="proj-link" data-open="greenpulse"><span class="link-text">Project details →</span></a>
+                        </div>
+                    </article>
+
+                    <article class="proj-card accent-amber" data-card="shops">
+                        <div class="proj-banner banner-amber">
+                            <span>WEB STORES</span>
+                            <span>Catalog + Orders</span>
+                        </div>
+                        <img src="images/flowers01.png" alt="Kvitucha Mriya web storefront" class="proj-shot">
+                        <div class="proj-body">
+                            <div>
+                                <h3>Kvitucha Mriya &amp; Enyky-Benyky</h3>
+                                <p class="proj-full">Web stores with filters, cart, AI catalog assistant, and clear delivery rules for local city routes and shipping.</p>
+                                <p class="proj-short">Filters, cart, AI helper, and clear delivery rules.</p>
+                            </div>
+                            <a href="#projects" class="proj-link" data-open="shops"><span class="link-text">Store details →</span></a>
+                        </div>
+                    </article>
+
+                    <article class="proj-card accent-coral" data-card="bots">
+                        <div class="proj-banner banner-coral">
+                            <span>WORKFLOW BOTS</span>
+                            <span>Tables · PDF · Intake</span>
+                        </div>
+                        <img src="images/bots.png" alt="Workflow automation bots" class="proj-shot">
+                        <div class="proj-body">
+                            <div>
+                                <h3>Routine Automation Bots</h3>
+                                <p class="proj-full">Handle repetitive data entry, PDF waybill generation, broadcasts, and request intake — saving hours every week.</p>
+                                <p class="proj-short">Spreadsheets, broadcasts, intake, screenshots &amp; PDFs.</p>
+                            </div>
+                            <a href="#projects" class="proj-link" data-open="bots"><span class="link-text">Bot details →</span></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="projects-github-bar">
+                    <span>More code and project repositories</span>
+                    <a href="https://github.com/StaDos" target="_blank" rel="noopener noreferrer" class="github-inline-link">GitHub (StaDos) →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. How I Work -->
+        <section id="process">
+            <div class="container">
+                <div class="sec-head">
+                    <h2>How I Work</h2>
+                    <p>A clear step-by-step flow without unnecessary red tape.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <span class="step-num">01</span>
+                        <div>
+                            <h3>Scope the Task</h3>
+                            <p>We look at where time or orders slip through and lock in the main goal.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">02</span>
+                        <div>
+                            <h3>Agree on the Plan</h3>
+                            <p>We define the logic, timeline, and price before writing code.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">03</span>
+                        <div>
+                            <h3>Build &amp; Test</h3>
+                            <p>I share working increments along the way so it fits how you actually work.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">04</span>
+                        <div>
+                            <h3>Ship to Production</h3>
+                            <p>Deploy to the server, verify on real scenarios, and launch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. Contact -->
+        <section id="contact">
+            <div class="container">
+                <div class="contact-box">
+                    <div>
+                        <h2>Let's Discuss Your Task</h2>
+                        <p>Tell me what you want to automate or launch — I'll reply straight to the point and suggest where to start.</p>
+                        <div class="contact-links">
+                            <a href="https://t.me/Shdow_Key" target="_blank" rel="noopener noreferrer" class="btn btn-green">Telegram</a>
+                            <a href="mailto:frytrydo45@duck.com" class="btn btn-ghost">Email</a>
+                        </div>
+                    </div>
+
+                    <form class="form-stack" id="quickForm">
+                        <input type="text" id="qName" placeholder="Your name" required>
+                        <input type="email" id="qEmail" placeholder="Your Email" required>
+                        <textarea id="qMsg" placeholder="Briefly describe your task..." required></textarea>
+                        <button type="submit" class="btn btn-amber">Send message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <span>MY_SKILLS · Stanislav</span>
+            <span>© 2026</span>
+        </div>
+    </footer>
+
+    <!-- Modal: Full Photo + Details -->
+    <div class="modal-bg" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="mClose" aria-label="Close">×</button>
+            <img src="" alt="" class="modal-shot" id="mImg">
+            <h3 id="mTitle">Title</h3>
+            <p id="mDesc"></p>
+            <p><strong>What it gives:</strong> <span id="mBenefit"></span></p>
+            <div class="modal-actions" id="mActions">
+                <a href="#contact" class="btn btn-green" id="mToContact">Discuss a similar task</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const details = {
+            greenpulse: {
+                img: 'images/greenpulse01.png',
+                title: 'GreenPulse — Plant Care & Financial Audit',
+                desc: 'Helps you stop keeping everything in your head or scattered notebooks: runs plant care scenarios, sends task reminders, tracks income and expenses, and generates PDF reports. Built for both home plant owners and greenhouses.',
+                benefit: 'Clear daily task order and transparent numbers on costs and results.',
+                extra: { label: 'Open bot', url: 'https://t.me/protman34_bot' }
+            },
+            shops: {
+                img: 'images/flowers01.png',
+                title: 'Web Stores: Kvitucha Mriya & Enyky-Benyky',
+                desc: 'A flower storefront with an AI catalog and care helper alongside a food storefront with filters, cart, and clear delivery schedule notices for local city routes and parcel shipping.',
+                benefit: 'Fewer repetitive questions in DMs and clear ordering terms for buyers.',
+                extra: { label: 'Open Enyky-Benyky', url: 'https://enyky-benyky.kropyvnytskyi.ua' }
+            },
+            bots: {
+                img: 'images/bots.png',
+                title: 'Workflow Automation Bots',
+                desc: 'Automate spreadsheet updates, broadcasts, request intake, reading data from screenshots, and generating personalized PDF waybills.',
+                benefit: 'Saves hours of manual work every week without repetitive copy-pasting.',
+                extra: null
+            }
+        };
+
+        const modalBg = document.getElementById('infoModal');
+        const mImg = document.getElementById('mImg');
+        const mTitle = document.getElementById('mTitle');
+        const mDesc = document.getElementById('mDesc');
+        const mBenefit = document.getElementById('mBenefit');
+        const mActions = document.getElementById('mActions');
+        const mToContact = document.getElementById('mToContact');
+
+        const openProjectModal = (key) => {
+            const item = details[key];
+            if (!item) return;
+
+            mImg.src = item.img;
+            mImg.alt = item.title;
+            mTitle.textContent = item.title;
+            mDesc.textContent = item.desc;
+            mBenefit.textContent = item.benefit;
+
+            mActions.querySelectorAll('.extra-link').forEach(el => el.remove());
+            if (item.extra) {
+                const a = document.createElement('a');
+                a.href = item.extra.url;
+                a.target = '_blank';
+                a.rel = 'noopener noreferrer';
+                a.className = 'btn btn-ghost extra-link';
+                a.textContent = item.extra.label;
+                mActions.appendChild(a);
+            }
+
+            modalBg.classList.add('open');
+        };
+
+        document.querySelectorAll('[data-open]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                openProjectModal(link.dataset.open);
+            });
+        });
+
+        document.querySelectorAll('.proj-card[data-card]').forEach(card => {
+            card.addEventListener('click', () => {
+                if (window.innerWidth <= 680) {
+                    openProjectModal(card.dataset.card);
+                }
+            });
+        });
+
+        const closeModal = () => modalBg.classList.remove('open');
+        document.getElementById('mClose').addEventListener('click', closeModal);
+        mToContact.addEventListener('click', closeModal);
+        modalBg.addEventListener('click', (e) => {
+            if (e.target === modalBg) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        document.getElementById('quickForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('qName').value.trim();
+            const email = document.getElementById('qEmail').value.trim();
+            const msg = document.getElementById('qMsg').value.trim();
+            const subj = encodeURIComponent(`Inquiry from ${name}`);
+            const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${msg}`);
+            window.location.href = `mailto:frytrydo45@duck.com?subject=${subj}&body=${body}`;
+        });
+    </script>
+</body>
+</html>
